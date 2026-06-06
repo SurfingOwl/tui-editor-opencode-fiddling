@@ -2,6 +2,10 @@
 
 A minimal terminal text editor built in Go. Single binary, no runtime deps.
 
+## Disclaimer
+
+This project has no affiliation to opencode nor anomalyco. It is only a test of the product.
+
 ## Install
 
 ```sh
